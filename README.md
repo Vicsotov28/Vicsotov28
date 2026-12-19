@@ -1,190 +1,197 @@
-# Hi there! I'm Vicente Soto Valladares 👋
+# Vicente Soto Valladares
 
-### Computer Engineering Student | Data Analytics | Business Intelligence | Software Development
+### Computer Engineering Student | Backend Development | Data Analytics | QA
 
-I'm a Computer Engineering student at **Duoc UC, Chile**, passionate about technology and building practical solutions through software development, data analytics, and business intelligence.
+**Computer Engineering student at Duoc UC, Chile**, with a technical focus on backend development, databases, software quality assurance, and data analytics.
 
-I enjoy transforming data into useful insights, developing applications, solving technical problems, and continuously expanding my knowledge. I'm also particularly interested in **cybersecurity and information security**.
+I have developed academic projects involving Java, Spring Boot, SQL, Python, Kotlin, REST APIs, microservices, automated testing, dimensional data modeling, ETL processes, and business intelligence dashboards.
 
-\<p align="left">   \<a href="mailto\:vicentesotov28\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20me-blue?style=flat-square&logo=gmail](https://img.shields.io/badge/Email-Contact%20me-blue?style=flat-square\&logo=gmail)" alt="Email"/>   \</a>   \<a href="[https://github.com/Vicsotov28](https://github.com/Vicsotov28)">     \<img src="[https://img.shields.io/badge/GitHub-Vicsotov28-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Vicsotov28-181717?style=flat-square\&logo=github)" alt="GitHub"/>   \</a>   \<img src="[https://img.shields.io/badge/Location-Chile-red?style=flat-square&logo=googlemaps](https://img.shields.io/badge/Location-Chile-red?style=flat-square\&logo=googlemaps)" alt="Location"/>   \<img src="[https://img.shields.io/badge/English-Intermediate-2ea44f?style=flat-square](https://img.shields.io/badge/English-Intermediate-2ea44f?style=flat-square)" alt="English level"/> \</p>
+I am interested in contributing to technology teams, strengthening my professional experience, and continuously developing my technical skills.
+
+📍 Santiago, Chile  
+📧 [vicentesotov28@gmail.com](mailto:vicentesotov28@gmail.com)  
+💼 [LinkedIn](https://www.linkedin.com/in/vicente-soto-valladares/)  
+💻 [GitHub](https://github.com/Vicsotov28)  
+🌐 [Tableau Public](https://public.tableau.com/app/profile/vicente.alberto.soto.valladares/vizzes)
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Engineering student at **Duoc UC**.
+- 🎓 Fourth-year Computer Engineering student at **Duoc UC**.
+- 💻 Interested in backend development, microservices, and REST API design.
 - 📊 Experience developing academic projects in data analytics and Business Intelligence.
-- 💻 Practical experience in software development, databases, and IT support.
-- 🔐 Strong interest in cybersecurity and information security.
-- 🌎 Based in Chile and open to remote professional opportunities.
-- 🌱 Continuously learning and developing my technical skills.
+- 🧪 Knowledge of software testing, including unit and functional testing.
+- 🗄️ Experience working with relational databases and SQL.
+- 🔐 Interested in cybersecurity and information security.
+- 🌎 Based in Chile and interested in junior and remote opportunities.
 
-## 🛠️ Technologies & Tools
+---
 
-### Programming & Software Development
+## 🛠️ Technical Skills
 
-\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square\&logo=kotlin\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square\&logo=springboot\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white](https://img.shields.io/badge/Android-3DDC84?style=flat-square\&logo=android\&logoColor=white)"/> \</p>
+**Programming Languages**
 
-### Data Analytics & Business Intelligence
+Java · Python · Kotlin · SQL · JavaScript · HTML5 · CSS3
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=flat-square\&logo=jupyter\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=flat-square\&logo=tableau\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/SSIS-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SSIS-CC2927?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/SSAS-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SSAS-CC2927?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)"/>
-\</p>
+**Backend Development & APIs**
 
-### Databases
+Spring Boot · Maven · REST APIs · Microservices Architecture · Swagger · Postman · Apache Kafka
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Room-3DDC84?style=flat-square&logo=android&logoColor=white](https://img.shields.io/badge/Room-3DDC84?style=flat-square\&logo=android\&logoColor=white)"/>
-\</p>
+**Databases & Data Analytics**
 
-### Tools & Platforms
+MySQL · PostgreSQL · SQL Server · Oracle SQL · Pandas · NumPy · Jupyter Notebook · Descriptive Statistics
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square\&logo=visualstudio\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square\&logo=androidstudio\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=flat-square\&logo=postman\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square\&logo=swagger\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white](https://img.shields.io/badge/WordPress-21759B?style=flat-square\&logo=wordpress\&logoColor=white)"/>
-\</p>
+**Business Intelligence**
+
+Power BI · Tableau Public · ETL · SSIS · SSAS · Dimensional Data Modeling · KPI Development
+
+**Software Quality & DevOps**
+
+JUnit 5 · Unit Testing · Functional Testing · Git · GitHub · Docker
+
+**Platforms & Digital Tools**
+
+Android Studio · Jetpack Compose · WordPress · WPBakery · Smart Slider Pro · Rank Math SEO · cPanel · phpMyAdmin
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📊 AndesMarket 360 — Business Intelligence
+### 1. AndesMarket 360 — Business Intelligence
 
-End-to-end academic Business Intelligence solution developed around a fictional retail business scenario.
+End-to-end academic Business Intelligence solution based on a fictional retail company.
 
-- Dimensional data modeling and SQL Server database implementation.
-- ETL workflow development using SQL Server Integration Services (SSIS).
-- Multidimensional OLAP cube development with SSAS.
-- Interactive reporting and business KPI visualization using Power BI.
+- Designed a dimensional data model using a star schema.
+- Developed ETL workflows using SQL Server Integration Services.
+- Created a multidimensional OLAP cube with SSAS.
+- Built interactive Power BI dashboards to visualize business KPIs.
 
 **Technologies:** SQL Server, SSIS, SSAS, Visual Studio, Power BI.
 
-🔗 [**View Repository**](https://github.com/Vicsotov28/andesmarket360-business-intelligence)
+🔗 [View Repository](https://github.com/Vicsotov28/andesmarket360-business-intelligence)
 
-### 🤖 Machine Learning — Banco Monopoly
+### 2. Machine Learning — Banco Monopoly
 
-Customer analytics project applying machine learning techniques to a banking dataset.
+Academic customer analytics project applying machine learning techniques to a banking dataset.
 
-- Data preparation, cleaning, and exploratory analysis.
+- Data cleaning and exploratory data analysis.
 - Regression and classification models.
 - Customer segmentation using K-Means.
-- Dimensionality reduction with PCA.
+- Dimensionality reduction using PCA.
 
 **Technologies:** Python, Pandas, NumPy, Scikit-learn, Jupyter Notebook.
 
-🔗 [**View Repository**](https://github.com/Vicsotov28/machine-learning-banco-monopoly)
+🔗 [View Repository](https://github.com/Vicsotov28/machine-learning-banco-monopoly)
 
-### 🛒 EcoMarketSPA — E-commerce Application
+### 3. EcoMarketSPA — E-commerce Microservices Application
 
-Academic e-commerce application focused on ecological and reusable products.
+Academic e-commerce project focused on ecological and reusable products.
 
-- Product catalog and categories.
-- User registration.
-- Shopping cart functionality.
-- Frontend and backend development.
+- Backend services for user, product catalog, and order management.
+- REST API documentation and validation.
+- Relational database integration.
+- Unit testing and service validation.
 
-### 📱 Huerto Gourmet — Android Application
+**Technologies:** Java, Spring Boot, MySQL, Maven, JUnit 5, Swagger, Postman, Docker, Apache Kafka.
 
-Academic mobile application developed for Android.
+### 4. Huerto Gourmet — Native Android Application
 
-- Native Android development.
-- MVVM architecture.
-- Local data persistence.
+Academic mobile application developed using native Android technologies.
 
-**Technologies:** Kotlin, Jetpack Compose, Room.
+- Implemented reactive user interfaces.
+- Developed menu, reservation, and ordering modules.
+- Applied MVVM architecture and ViewModel state management.
 
----
+**Technologies:** Kotlin, Android Studio, Jetpack Compose, Material 3, ViewModel.
 
-## 🎓 Education & Professional Training
+### 5. Data Analytics — Desafío Latam
 
-### Duoc UC — Computer Engineering
+Collection of practical exercises and learning projects completed during my Data Analytics training.
 
-Currently pursuing a degree in Computer Engineering, developing skills in software development, databases, systems, and information technologies.
+- Data cleaning and transformation.
+- Exploratory data analysis using Python.
+- SQL queries and relational database analysis.
+- Interactive dashboards and data visualization.
 
-### Desafío Latam — Data Analytics Career Certification
+**Technologies:** Python, Pandas, NumPy, Jupyter Notebook, PostgreSQL, Tableau Public.
 
-Completed the **Data Analytics Bootcamp** at Desafío Latam, covering the main stages of the data analysis lifecycle.
+🔗 [View Desafío Latam Repository](https://github.com/Vicsotov28/Desafio-Latam)
 
-**Training modules:**
-
-- **SQL for Data Analytics:** relational databases, queries, JOINs, aggregations, subqueries, and data modeling.
-- **Python for Data Analytics:** data manipulation with Pandas and NumPy, data cleaning, and visualization.
-- **Statistical Analysis with Python:** descriptive and inferential statistics, probability distributions, hypothesis testing, and regression.
-- **Data Visualization & Insights Communication:** interactive dashboards, KPIs, Tableau, and data storytelling.
-
-**Tools:** PostgreSQL, Python, Pandas, NumPy, Jupyter Notebook, Scikit-learn, Matplotlib, Seaborn, and Tableau.
-
-🏅 **Certification:** Data Analytics Career Certification — Desafío Latam.
-
-🔗 [**View Desafío Latam Repository & Certificates**](https://github.com/Vicsotov28/Desafio-Latam)
-
-🔗 [**Explore my Tableau dashboards**](https://public.tableau.com/app/profile/vicente.alberto.soto.valladares/vizzes)
+🔗 [Explore Tableau Dashboards](https://public.tableau.com/app/profile/vicente.alberto.soto.valladares/vizzes)
 
 ---
 
-## 💼 Practical Experience
+## 💼 Professional Experience
 
-### IT Intern — Medios ContraPlano
+### Medios ContraPlano — Web Support & Digital Content Intern
 
-**August – September 2026 | 180 hours | Remote**
+**August 2026 – September 2026 | 180 hours**
 
-Completed a professional internship supporting website administration, maintenance, and IT-related tasks.
+- Managed and published editorial content using WordPress.
+- Optimized digital articles using SEO practices, including headings, keywords, metadata, and readability.
+- Performed website maintenance and plugin updates.
+- Worked with WPBakery and Smart Slider Pro for visual content management.
+- Edited multimedia resources using Clipchamp and Photopea.
 
-- WordPress content management and publishing.
-- Plugin configuration and website maintenance.
-- Basic website optimization and SEO tasks using Rank Math.
-- Support with cPanel and phpMyAdmin.
-- Multimedia content editing and publishing support.
+### Verdulería San Expedito — Cashier & Inventory Management
+
+**January 2023 – January 2026**
+
+- Managed cash register operations and customer service.
+- Maintained daily transaction records and cash reconciliations.
+- Monitored inventory, stock rotation, and merchandise replenishment.
+
+---
+
+## 🎓 Education & Training
+
+### Duoc UC
+**Computer Engineering | 2023 – Present**
+
+Sede Antonio Varas, Chile.
+
+Relevant academic subjects:
+- IT Requirements Analysis and Planning.
+- Data Modeling Analysis and Development.
+- Software Development and Databases.
+
+### Desafío Latam
+**Data Analytics Bootcamp | 2025 – 2026**
+
+Complementary professional training focused on data analysis and visualization.
+
+Relevant modules:
+- SQL for Data Analytics.
+- Python Programming for Data Analytics.
+- Statistical Analysis with Python.
+- Data Visualization and Insights Communication.
 
 ---
 
 ## 🎯 Professional Interests
 
-- Cybersecurity and Information Security.
-- Software Development and Backend Development.
+- Backend Development and Software Architecture.
+- Quality Assurance and Software Testing.
 - Data Analytics and Business Intelligence.
-- Machine Learning.
-- IT Support and Systems Administration.
+- Cybersecurity and Information Security.
+- Continuous learning and professional development.
 
 ---
 
-## 📫 Let's Connect
+## 📫 Contact
 
-I'm interested in connecting with technology professionals, collaborating on projects, and exploring opportunities to grow in the IT industry.
+I'm interested in connecting with technology professionals, collaborating on projects, and exploring junior opportunities where I can contribute and continue growing.
 
-- **Email:** [vicentesotov28@gmail.com](mailto\:vicentesotov28@gmail.com)
-- **GitHub:** [@Vicsotov28](https://github.com/Vicsotov28)
-- **Location:** Chile
-- **Tableau:** [My Public Profile](https://public.tableau.com/app/profile/vicente.alberto.soto.valladares/vizzes)
-
----
-
-\<p align="center">
-&#x20; \<i>"Always learning, building, and improving through technology."\</i>
-\</p>
-
-\<p align="center">
-&#x20; Thanks for visiting my profile!
-\</p>
+- **Email:** [vicentesotov28@gmail.com](mailto:vicentesotov28@gmail.com)
+- **LinkedIn:** [Vicente Soto Valladares](https://www.linkedin.com/in/vicente-soto-valladares/)
+- **GitHub:** [Vicsotov28](https://github.com/Vicsotov28)
+- **Tableau Public:** [My Dashboards](https://public.tableau.com/app/profile/vicente.alberto.soto.valladares/vizzes)
 
 ---
+
+*Always learning, building, and improving through technology.*
 
 ### 🇨🇱 Sobre mí
 
-Estudiante de Ingeniería en Informática en Duoc UC, interesado en el desarrollo de software, análisis de datos, Business Intelligence y especialmente la ciberseguridad. He desarrollado proyectos académicos utilizando Python, SQL, Machine Learning, Power BI y tecnologías de desarrollo de aplicaciones. Además, cuento con experiencia práctica en soporte y administración web, junto con formación complementaria en Data Analytics por Desafío Latam.
+Estudiante de cuarto año de Ingeniería en Informática en Duoc UC, con enfoque en desarrollo backend, bases de datos, aseguramiento de calidad de software y análisis de datos. He trabajado en proyectos académicos utilizando Java, Spring Boot, Python, Kotlin, SQL, microservicios, APIs REST, pruebas de software y herramientas de Business Intelligence. Complemento mi formación con experiencia práctica en soporte web y contenidos digitales, además de formación en Data Analytics por Desafío Latam.
