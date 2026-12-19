@@ -1,197 +1,207 @@
-# Vicente Soto Valladares
+<h1 align="center">Hi, I'm Vicente Soto Valladares 👋</h1>
+<h3 align="center">Computer Engineering Student · Backend Development · Data Analytics · QA</h3>
 
-### Computer Engineering Student | Backend Development | Data Analytics | QA
+<p align="center">
+  <a href="https://www.linkedin.com/in/vicente-soto-valladares/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:vicentesotov28@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://public.tableau.com/app/profile/vicente.alberto.soto.valladares/vizzes" target="_blank">
+    <img src="https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau Public"/>
+  </a>
+</p>
 
-**Computer Engineering student at Duoc UC, Chile**, with a technical focus on backend development, databases, software quality assurance, and data analytics.
-
-I have developed academic projects involving Java, Spring Boot, SQL, Python, Kotlin, REST APIs, microservices, automated testing, dimensional data modeling, ETL processes, and business intelligence dashboards.
-
-I am interested in contributing to technology teams, strengthening my professional experience, and continuously developing my technical skills.
-
-📍 Santiago, Chile  
-📧 [vicentesotov28@gmail.com](mailto:vicentesotov28@gmail.com)  
-💼 [LinkedIn](https://www.linkedin.com/in/vicente-soto-valladares/)  
-💻 [GitHub](https://github.com/Vicsotov28)  
-🌐 [Tableau Public](https://public.tableau.com/app/profile/vicente.alberto.soto.valladares/vizzes)
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 Fourth-year Computer Engineering student at **Duoc UC**.
-- 💻 Interested in backend development, microservices, and REST API design.
-- 📊 Experience developing academic projects in data analytics and Business Intelligence.
-- 🧪 Knowledge of software testing, including unit and functional testing.
-- 🗄️ Experience working with relational databases and SQL.
-- 🔐 Interested in cybersecurity and information security.
-- 🌎 Based in Chile and interested in junior and remote opportunities.
+<p align="center">
+  📍 Santiago, Chile · 🌎 Open to remote work · 🗣️ Spanish (Native) & English (Intermediate)
+</p>
 
 ---
 
-## 🛠️ Technical Skills
+### 👨‍💻 About Me
 
-**Programming Languages**
+I am a **Computer Engineering student at Duoc UC** (Santiago, Chile) with a technical focus on **backend development, databases, software quality assurance, and data analytics**. Through my academic projects I have worked with **Java, Spring Boot, SQL, Python, and Kotlin**, building REST APIs, microservices, automated tests, dimensional data models, ETL processes, and Business Intelligence dashboards.
 
-Java · Python · Kotlin · SQL · JavaScript · HTML5 · CSS3
+I complement my degree with the **Data Analytics Bootcamp at Desafío Latam** (SQL, Python, statistics, and data visualization) and with hands-on experience in web support and digital content management, where I worked with WordPress, SEO, and website maintenance.
 
-**Backend Development & APIs**
+I enjoy understanding how a system works from the database to the API, and how data turns into decisions through clear dashboards. I also have a growing interest in **cybersecurity and information security**.
 
-Spring Boot · Maven · REST APIs · Microservices Architecture · Swagger · Postman · Apache Kafka
-
-**Databases & Data Analytics**
-
-MySQL · PostgreSQL · SQL Server · Oracle SQL · Pandas · NumPy · Jupyter Notebook · Descriptive Statistics
-
-**Business Intelligence**
-
-Power BI · Tableau Public · ETL · SSIS · SSAS · Dimensional Data Modeling · KPI Development
-
-**Software Quality & DevOps**
-
-JUnit 5 · Unit Testing · Functional Testing · Git · GitHub · Docker
-
-**Platforms & Digital Tools**
-
-Android Studio · Jetpack Compose · WordPress · WPBakery · Smart Slider Pro · Rank Math SEO · cPanel · phpMyAdmin
+**What I am looking for:** junior roles, internships, and remote opportunities in **Backend Development, Software QA, Data Analytics, or Business Intelligence**, where I can contribute to a technology team, learn from experienced professionals, and keep growing.
 
 ---
 
-## 🚀 Featured Projects
+### 🎯 Focus Areas
 
-### 1. AndesMarket 360 — Business Intelligence
+| Area | Core Skills & Tools | What I have done |
+| :--- | :--- | :--- |
+| **Backend Development** | Java, Spring Boot, REST APIs, Microservices, MySQL, Maven, Apache Kafka | Built backend services for users, products, and orders in an e-commerce microservices project |
+| **Software QA** | JUnit 5, Unit & Functional Testing, Postman, Swagger | Validated and documented REST APIs and wrote unit tests for service logic |
+| **Data Analytics** | SQL, Python, Pandas, NumPy, Jupyter, Tableau Public | Data cleaning, exploratory analysis, statistics, and visualization in bootcamp and academic work |
+| **Business Intelligence** | Dimensional Modeling (Star Schema), ETL (SSIS), OLAP (SSAS), Power BI | Delivered an end-to-end BI solution, from SQL Server to Power BI dashboards |
+| **Databases** | MySQL, PostgreSQL, SQL Server, Oracle SQL | Relational design, queries, and integration with applications |
+| **Current Interest** | Cybersecurity & Information Security | Learning secure development and security fundamentals |
 
-End-to-end academic Business Intelligence solution based on a fictional retail company.
+---
 
-- Designed a dimensional data model using a star schema.
-- Developed ETL workflows using SQL Server Integration Services.
-- Created a multidimensional OLAP cube with SSAS.
-- Built interactive Power BI dashboards to visualize business KPIs.
+### 🛠️ Tech Stack
 
-**Technologies:** SQL Server, SSIS, SSAS, Visual Studio, Power BI.
+**Languages & Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,py,kotlin,js,html,css,maven,kafka,postman" alt="Languages and Backend" />
+</p>
 
-🔗 [View Repository](https://github.com/Vicsotov28/andesmarket360-business-intelligence)
+**Databases, Data & Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,pandas,numpy,jupyter,powerbi,tableau,git,github,docker,androidstudio,wordpress" alt="Databases, Data and Tools" />
+</p>
 
-### 2. Machine Learning — Banco Monopoly
+| Category | Technologies |
+| :--- | :--- |
+| **Programming Languages** | Java · Python · Kotlin · SQL · JavaScript · HTML5 · CSS3 |
+| **Backend & APIs** | Spring Boot · Maven · REST APIs · Microservices Architecture · Swagger · Postman · Apache Kafka |
+| **Databases** | MySQL · PostgreSQL · SQL Server · Oracle SQL |
+| **Data Analytics** | Pandas · NumPy · Jupyter Notebook · Descriptive Statistics · Tableau Public · Power BI |
+| **Business Intelligence** | SSIS · SSAS · ETL · Dimensional Modeling · KPI Development |
+| **Quality & DevOps** | JUnit 5 · Unit Testing · Functional Testing · Git · GitHub · Docker |
+| **Mobile** | Android Studio · Kotlin · Jetpack Compose · Material 3 · MVVM |
+| **Web & Digital Tools** | WordPress · WPBakery · Smart Slider Pro · Rank Math SEO · cPanel · phpMyAdmin |
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Area | Main Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **AndesMarket 360** | Business Intelligence | SQL Server, SSIS, SSAS, Power BI | [Repo](https://github.com/Vicsotov28/andesmarket360-business-intelligence) |
+| **EcoMarketSPA** | Backend / QA | Java, Spring Boot, MySQL, JUnit 5, Docker, Kafka | [Repo](https://github.com/Vicsotov28/EcoMarket-Microservicios) |
+| **Banco Monopoly ML** | Data Analytics / ML | Python, Pandas, NumPy, Scikit-learn, Jupyter | [Repo](https://github.com/Vicsotov28/machine-learning-banco-monopoly) |
+| **Desafío Latam** | Data Analytics | SQL, Python, PostgreSQL, Tableau Public | [Repo](https://github.com/Vicsotov28/Desafio-Latam) · [Dashboards](https://public.tableau.com/app/profile/vicente.alberto.soto.valladares/vizzes) |
+| **Huerto Gourmet** | Mobile (Android) | Kotlin, Jetpack Compose, Material 3, MVVM | Repo coming soon |
+
+#### 1. 📊 AndesMarket 360: Business Intelligence
+
+End-to-end academic BI solution for a fictional retail company, covering the full flow from raw data to business insights.
+
+- Designed a **dimensional data model (star schema)** in SQL Server.
+- Built **ETL workflows** with SQL Server Integration Services (SSIS) to load and transform data.
+- Created a **multidimensional OLAP cube** with SQL Server Analysis Services (SSAS).
+- Developed interactive **Power BI dashboards** to visualize and monitor business KPIs.
+
+**Stack:** SQL Server · SSIS · SSAS · Visual Studio · Power BI
+
+🔗 [View repository](https://github.com/Vicsotov28/andesmarket360-business-intelligence)
+
+#### 2. ⚙️ EcoMarketSPA: E-commerce Microservices
+
+Academic e-commerce platform for ecological and reusable products, designed with a microservices architecture.
+
+- Developed backend services for **users, product catalog, and order management**.
+- Documented and validated **REST APIs** using **Swagger** and **Postman**.
+- Integrated a relational **MySQL** database.
+- Implemented **unit testing with JUnit 5** to validate service behavior.
+- Used **Docker** for containerization and **Apache Kafka** for messaging between services.
+
+**Stack:** Java · Spring Boot · MySQL · Maven · JUnit 5 · Swagger · Postman · Docker · Apache Kafka
+
+🔗 [View repository](https://github.com/Vicsotov28/EcoMarket-Microservicios)
+
+#### 3. 🤖 Banco Monopoly: Machine Learning
 
 Academic customer analytics project applying machine learning techniques to a banking dataset.
 
-- Data cleaning and exploratory data analysis.
-- Regression and classification models.
-- Customer segmentation using K-Means.
-- Dimensionality reduction using PCA.
+- **Data cleaning** and **exploratory data analysis** to understand customer behavior.
+- Trained **regression** and **classification** models.
+- Segmented customers using **K-Means clustering**.
+- Applied **PCA** for dimensionality reduction and visualization.
 
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, Jupyter Notebook.
+**Stack:** Python · Pandas · NumPy · Scikit-learn · Jupyter Notebook
 
-🔗 [View Repository](https://github.com/Vicsotov28/machine-learning-banco-monopoly)
+🔗 [View repository](https://github.com/Vicsotov28/machine-learning-banco-monopoly)
 
-### 3. EcoMarketSPA — E-commerce Microservices Application
+#### 4. 📈 Desafío Latam: Data Analytics
 
-Academic e-commerce project focused on ecological and reusable products.
+Repository with exercises and practice projects from my **Data Analytics Bootcamp at Desafío Latam** (2025 – 2026), organized around four modules: SQL for Data Analysis, Python Programming for Data Analysis, Statistical Analysis with Python, and Data Visualization and Insights Communication.
 
-- Backend services for user, product catalog, and order management.
-- REST API documentation and validation.
-- Relational database integration.
-- Unit testing and service validation.
+- Data cleaning and transformation with **Python and Pandas**.
+- **SQL** queries and analysis on relational databases (PostgreSQL).
+- Statistical analysis and exploratory data analysis in **Jupyter Notebook**.
+- Interactive dashboards and storytelling with **Tableau Public**.
 
-**Technologies:** Java, Spring Boot, MySQL, Maven, JUnit 5, Swagger, Postman, Docker, Apache Kafka.
+**Stack:** Python · Pandas · NumPy · Jupyter Notebook · PostgreSQL · Tableau Public
 
-### 4. Huerto Gourmet — Native Android Application
+🔗 [View repository](https://github.com/Vicsotov28/Desafio-Latam) · 🔗 [Explore Tableau dashboards](https://public.tableau.com/app/profile/vicente.alberto.soto.valladares/vizzes)
 
-Academic mobile application developed using native Android technologies.
+#### 5. 📱 Huerto Gourmet: Native Android App
 
-- Implemented reactive user interfaces.
-- Developed menu, reservation, and ordering modules.
-- Applied MVVM architecture and ViewModel state management.
+Academic native mobile application with menu, reservation, and ordering modules.
 
-**Technologies:** Kotlin, Android Studio, Jetpack Compose, Material 3, ViewModel.
+- Built reactive user interfaces with **Jetpack Compose** and **Material 3**.
+- Applied **MVVM architecture** with **ViewModel** state management.
+- Developed the menu, reservation, and ordering flows.
 
-### 5. Data Analytics — Desafío Latam
-
-Collection of practical exercises and learning projects completed during my Data Analytics training.
-
-- Data cleaning and transformation.
-- Exploratory data analysis using Python.
-- SQL queries and relational database analysis.
-- Interactive dashboards and data visualization.
-
-**Technologies:** Python, Pandas, NumPy, Jupyter Notebook, PostgreSQL, Tableau Public.
-
-🔗 [View Desafío Latam Repository](https://github.com/Vicsotov28/Desafio-Latam)
-
-🔗 [Explore Tableau Dashboards](https://public.tableau.com/app/profile/vicente.alberto.soto.valladares/vizzes)
+**Stack:** Kotlin · Android Studio · Jetpack Compose · Material 3 · ViewModel
 
 ---
 
-## 💼 Professional Experience
+### 💼 Experience
 
-### Medios ContraPlano — Web Support & Digital Content Intern
+**Web Support & Digital Content Intern: Medios ContraPlano** *(Aug 2026 – Sep 2026 · 180 hours)*
 
-**August 2026 – September 2026 | 180 hours**
-
-- Managed and published editorial content using WordPress.
-- Optimized digital articles using SEO practices, including headings, keywords, metadata, and readability.
+- Managed and published editorial content in **WordPress**, using **WPBakery** and **Smart Slider Pro** for visual layouts.
+- Applied on-page **SEO** best practices (headings, keywords, metadata, and readability) with **Rank Math SEO**.
 - Performed website maintenance and plugin updates.
-- Worked with WPBakery and Smart Slider Pro for visual content management.
-- Edited multimedia resources using Clipchamp and Photopea.
+- Edited multimedia resources with Clipchamp and Photopea.
 
-### Verdulería San Expedito — Cashier & Inventory Management
-
-**January 2023 – January 2026**
+**Cashier & Inventory Manager: Verdulería San Expedito** *(Jan 2023 – Jan 2026)*
 
 - Managed cash register operations and customer service.
 - Maintained daily transaction records and cash reconciliations.
-- Monitored inventory, stock rotation, and merchandise replenishment.
+- Controlled inventory, stock rotation, and merchandise replenishment.
+- Built habits of responsibility, accuracy, and attention to detail that I now apply to technical work.
 
 ---
 
-## 🎓 Education & Training
+### 🎓 Education & Training
 
-### Duoc UC
-**Computer Engineering | 2023 – Present**
+**Computer Engineering (Ingeniería en Informática): Duoc UC, Sede Antonio Varas** *(2023 – Present)*
 
-Sede Antonio Varas, Chile.
+Relevant subjects: IT Requirements Analysis and Planning · Data Modeling · Software Development and Databases · Business Intelligence · Machine Learning
 
-Relevant academic subjects:
-- IT Requirements Analysis and Planning.
-- Data Modeling Analysis and Development.
-- Software Development and Databases.
+**Data Analytics Bootcamp: Desafío Latam** *(2025 – 2026)*
 
-### Desafío Latam
-**Data Analytics Bootcamp | 2025 – 2026**
+Complementary hands-on training focused on data analysis and visualization:
 
-Complementary professional training focused on data analysis and visualization.
-
-Relevant modules:
-- SQL for Data Analytics.
-- Python Programming for Data Analytics.
-- Statistical Analysis with Python.
-- Data Visualization and Insights Communication.
+1. SQL for Data Analysis
+2. Python Programming for Data Analysis
+3. Statistical Analysis with Python
+4. Data Visualization and Insights Communication
 
 ---
 
-## 🎯 Professional Interests
+### 📊 GitHub Stats
 
-- Backend Development and Software Architecture.
-- Quality Assurance and Software Testing.
-- Data Analytics and Business Intelligence.
-- Cybersecurity and Information Security.
-- Continuous learning and professional development.
-
----
-
-## 📫 Contact
-
-I'm interested in connecting with technology professionals, collaborating on projects, and exploring junior opportunities where I can contribute and continue growing.
-
-- **Email:** [vicentesotov28@gmail.com](mailto:vicentesotov28@gmail.com)
-- **LinkedIn:** [Vicente Soto Valladares](https://www.linkedin.com/in/vicente-soto-valladares/)
-- **GitHub:** [Vicsotov28](https://github.com/Vicsotov28)
-- **Tableau Public:** [My Dashboards](https://public.tableau.com/app/profile/vicente.alberto.soto.valladares/vizzes)
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Vicsotov28&show_icons=true&theme=tokyonight&hide_border=true" alt="Vicente's GitHub stats"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vicsotov28&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
 
 ---
 
-*Always learning, building, and improving through technology.*
+### 📫 Let's Connect
+
+I am happy to connect with tech professionals and recruiters about junior roles, internships, and remote opportunities, or to talk about backend, data, and software quality.
+
+- 📧 **Email:** [vicentesotov28@gmail.com](mailto:vicentesotov28@gmail.com)
+- 💼 **LinkedIn:** [vicente-soto-valladares](https://www.linkedin.com/in/vicente-soto-valladares/)
+- 📊 **Tableau Public:** [My dashboards](https://public.tableau.com/app/profile/vicente.alberto.soto.valladares/vizzes)
+
+---
 
 ### 🇨🇱 Sobre mí
 
-Estudiante de cuarto año de Ingeniería en Informática en Duoc UC, con enfoque en desarrollo backend, bases de datos, aseguramiento de calidad de software y análisis de datos. He trabajado en proyectos académicos utilizando Java, Spring Boot, Python, Kotlin, SQL, microservicios, APIs REST, pruebas de software y herramientas de Business Intelligence. Complemento mi formación con experiencia práctica en soporte web y contenidos digitales, además de formación en Data Analytics por Desafío Latam.
+Soy **estudiante de Ingeniería en Informática en Duoc UC**, con enfoque en desarrollo backend, bases de datos, aseguramiento de calidad de software (QA), análisis de datos y Business Intelligence. He desarrollado proyectos académicos con Java, Spring Boot, Python, Kotlin, SQL, microservicios, APIs REST, pruebas unitarias y herramientas como SSIS, SSAS y Power BI.
+
+Complemento mi formación con el **Bootcamp de Data Analytics de Desafío Latam** (SQL, Python, estadística y visualización de datos) y con experiencia práctica en soporte web y contenidos digitales, además de mi trabajo en gestión de caja e inventario, que me enseñó responsabilidad y precisión.
+
+Busco oportunidades **junior, prácticas profesionales y trabajo remoto** en Backend, QA, Data Analytics o Business Intelligence.
